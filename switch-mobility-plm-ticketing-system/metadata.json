@@ -1,0 +1,8 @@
+
+{
+  "name": "Switch Mobility PLM Ticketing System",
+  "description": "A high-performance, desktop-class ticketing system for Switch Mobility PLM environments featuring smart categorization and real-time analytics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
